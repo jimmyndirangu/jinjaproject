@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us - Ecommerce Store{% endblock %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-lg-6">
+            <h1 class="mb-4">About Our Store</h1>
+            <p class="lead">We are a leading ecommerce platform committed to providing exceptional shopping experiences. Founded in 2020, we've grown to serve thousands of satisfied customers worldwide.</p>
+            <p>Our mission is to offer high-quality products at competitive prices while ensuring fast, reliable delivery and outstanding customer service. We believe in innovation, sustainability, and building lasting relationships with our community.</p>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="text-center">
+                        <h3 class="text-primary">10K+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="text-center">
+                        <h3 class="text-primary">500+</h3>
+                        <p>Products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <img src="https://picsum.photos/600/400?random=5" alt="About Us" class="img-fluid rounded shadow">
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <h2 class="text-center mb-4">Our Team</h2>
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card text-center h-100 shadow-sm">
+                <img src="https://picsum.photos/300/300?random=6" class="card-img-top rounded-circle mt-3 mx-auto" alt="John Doe" style="width: 150px; height: 150px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">John Doe</h5>
+                    <p class="card-text">CEO & Founder</p>
+                    <p class="text-muted">Visionary leader with 15+ years in ecommerce.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card text-center h-100 shadow-sm">
+                <img src="https://picsum.photos/300/300?random=7" class="card-img-top rounded-circle mt-3 mx-auto" alt="Jane Smith" style="width: 150px; height: 150px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Jane Smith</h5>
+                    <p class="card-text">Marketing Director</p>
+                    <p class="text-muted">Expert in digital marketing and customer engagement.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card text-center h-100 shadow-sm">
+                <img src="https://picsum.photos/300/300?random=8" class="card-img-top rounded-circle mt-3 mx-auto" alt="Bob Johnson" style="width: 150px; height: 150px; object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title">Bob Johnson</h5>
+                    <p class="card-text">Operations Manager</p>
+                    <p class="text-muted">Ensures smooth operations and customer satisfaction.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-light p-4 rounded mt-5">
+        <h3 class="text-center mb-3">Our Values</h3>
+        <div class="row text-center">
+            <div class="col-md-3">
+                <i class="fas fa-heart fa-2x text-danger mb-2"></i>
+                <h6>Customer First</h6>
+            </div>
+            <div class="col-md-3">
+                <i class="fas fa-leaf fa-2x text-success mb-2"></i>
+                <h6>Sustainability</h6>
+            </div>
+            <div class="col-md-3">
+                <i class="fas fa-lightbulb fa-2x text-warning mb-2"></i>
+                <h6>Innovation</h6>
+            </div>
+            <div class="col-md-3">
+                <i class="fas fa-handshake fa-2x text-info mb-2"></i>
+                <h6>Integrity</h6>
+            </div>
+        </div>
+    </div>
+{% endblock %}

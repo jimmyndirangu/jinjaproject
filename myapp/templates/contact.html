@@ -1,0 +1,92 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us - Ecommerce Store{% endblock %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-lg-6 mb-4">
+            <h1 class="mb-4">Get in Touch</h1>
+            <p class="lead">We'd love to hear from you! Whether you have questions about our products, need support, or want to provide feedback, our team is here to help.</p>
+            
+            <div class="contact-info">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-map-marker-alt fa-2x text-primary me-3"></i>
+                    <div>
+                        <h5>Address</h5>
+                        <p>123 Ecommerce Street<br>Online City, OC 12345<br>United States</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-phone fa-2x text-primary me-3"></i>
+                    <div>
+                        <h5>Phone</h5>
+                        <p>(123) 456-7890</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-envelope fa-2x text-primary me-3"></i>
+                    <div>
+                        <h5>Email</h5>
+                        <p>info@ecommercestore.com</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-clock fa-2x text-primary me-3"></i>
+                    <div>
+                        <h5>Business Hours</h5>
+                        <p>Mon-Fri: 9AM-6PM<br>Sat-Sun: 10AM-4PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-6">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h3 class="card-title mb-4">Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" class="form-control" id="subject" name="subject" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-center mb-4">Find Us</h2>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.241264875!2d-73.98710668459375!3d40.75889597932781!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1643123456789!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-light p-4 rounded mt-5 text-center">
+        <h3>Follow Us</h3>
+        <p>Stay connected and get the latest updates</p>
+        <div class="d-flex justify-content-center">
+            <a href="#" class="btn btn-outline-primary me-2"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="btn btn-outline-primary me-2"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="btn btn-outline-primary me-2"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="btn btn-outline-primary"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+{% endblock %}
